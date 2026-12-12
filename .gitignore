@@ -1,0 +1,17 @@
+# Archivos temporales de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Obsidian: estado de ventana (no compartir)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# Basura de editores
+*.tmp
+*.swp
+*~
+
+# Papelera de Obsidian
+.trash/
